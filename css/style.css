@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background-color: #D6E1F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.contenido{
+    width: 20%;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+.contenido img{
+    width: 100%;
+    border-radius: 10px;
+}
+.contenido .titulo{
+    margin: 20px 0 10px 0;
+}
+.contenido .parrafo{
+    margin-bottom: 20px;
+    color: #aaaaaa;
+}
+@media (max-width: 1024px){
+    .contenido{
+        width: 30%;
+    }
+}
+@media (max-width: 900px){
+    .contenido{
+        width: 40%;
+    }
+}
+@media (max-width: 500px){
+    .contenido{
+        width: 65%;
+    }
+}

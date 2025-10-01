@@ -1,2 +1,5 @@
-# QR-code-component
-Repositorio desafío QR code component de front end mentor
+# Frontend Mentor - QR code component
+
+![Design preview for the QR code component coding challenge](./preview.jpg)
+
+## Welcome! 👋
